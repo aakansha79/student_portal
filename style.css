@@ -1,0 +1,13 @@
+body { font-family: Arial, sans-serif; margin:0; padding:0; }
+# .site-header { background:#2b6cb0; color:white; padding:12px 20px; display:flex; justify-content:space-between; align-items:center }
+# .login-box { max-width:420px; margin:40px auto; padding:20px; border:1px solid #ddd; border-radius:8px }
+# input, button { width:100%; padding:8px; margin:6px 0 }
+# .dashboard { display:flex; gap:20px; padding:20px }
+# .sidebar { width:200px }
+# .content-area { flex:1 }
+# .resource-card { border:1px solid #ddd; padding:12px; margin-bottom:8px; border-radius:6px }
+# .filter.active { font-weight:bold }
+# .flashes { list-style:none; padding:0 }
+# .flash { padding:8px; margin:8px; border-radius:6px }
+# .flash.success { background:#e6fffa }
+# .flash.danger { background:#ffe6e6 }
